@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>An Interactive Self-driving Laboratory for Robot Component Discovery: Fingertip Design as a Case Study</title>
+<link rel="stylesheet" href="static/page.css">
+<main>
+<header>
+<h1>An Interactive Self-driving Laboratory for Robot Component Discovery:<span>Fingertip Design as a Case Study</span></h1>
+<div class="authors">Johannes Ringwald<sup>1,2</sup> &nbsp; &nbsp; Sami Haddadin<sup>3</sup></div>
+<div class="aff"><sup>1</sup> Chair of Robotics and Systems Intelligence, Technical University Munich<br>
+<sup>2</sup> Munich Institute of Robotics and Machine Intelligence, TUM<br>
+<sup>3</sup> Mohamed bin Zayed University of Artificial Intelligence, Abu Dhabi</div>
+<div class="resources" role="group" aria-label="Paper resources, coming soon">
+<button type="button" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h10l4 4v14H5z M14 3v5h5 M9 12h6 M9 16h6"/></svg>arXiv</button>
+<button type="button" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h7l2 2h9v12H3z M3 11h18"/></svg>Supplementary Material</button>
+<button type="button" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3Q6 3 6 6v3q0 3-3 3 3 0 3 3v3q0 3 3 3 M15 3q3 0 3 3v3q0 3 3 3-3 0-3 3v3q0 3-3 3"/></svg>BibTeX</button>
+</div>
+<div class="availability">Resource links coming soon</div>
+</header>
+<p class="intro">How can robot components be designed for physical interactions that are difficult to predict in simulation?</p>
+<p class="intro">We introduce <strong>Cooperative Robot Discovery and Synthesis (CRDS)</strong>, an approach that combines human engineering expertise with automated physical experimentation. Its implementation in <strong>REACTOR</strong>, a self-driving engineering laboratory, is demonstrated through the discovery of robotic fingertips for manipulating deformable objects.</p>
+<div data-video="0"></div>
+<div class="playlist-row">
+<a class="playlist" href="https://youtube.com/playlist?list=PLF1aBrP90Mfc&amp;si=krk5e3V2ATujHtsb" target="_blank" rel="noopener noreferrer">
+<svg viewBox="0 0 36 36" aria-hidden="true"><path d="M3 7h25M3 14h25M3 21h14M3 28h14" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M22 19v14l12-7z" fill="currentColor"/></svg>
+<span>Paper walkthrough playlist<small>8 videos on YouTube</small></span>
+<span aria-hidden="true">↗</span>
+</a>
+</div>
+<nav><strong>Explore the study</strong><button id="all">Expand all</button></nav>
+<details class="section"><summary>How physical experiments can drive cooperative robot discovery -<small><em>The full abstract and a visual overview of cooperative robot discovery through physical experimentation.</em></small></summary>
+<details class="fold"><summary>Full abstract</summary>
+<p>Robot deployment in contact-rich real-world tasks remains constrained by a slow, error-prone, and sim-to-real gap-plagued hardware design process. To address this challenge, we introduce Cooperative Robot Discovery and Synthesis (CRDS) as an interactive expert-centered paradigm for robot and engineering embodiment discovery, combining human expertise with AI design assistance and experiment outcome-based feedback for exogenous physical evolutionary optimization. CRDS extends the self-driving laboratory paradigm from automated scientific experimentation to expert-centered engineering embodiment discovery, merging continuous human creative guidance with computational scalability, while tunneling the sim-to-real gap through task-grounded real-world synthesis and fitness feedback, leveraging the concept of Artificial Physical Evolution (APE). As an instantiation of CRDS, we introduce REACTOR, to our knowledge, the first domain-specific self-driving engineering laboratory that realizes exogenous APE as its operational principle to automate physical synthesis, testing, and evolutionary optimization of robot fingertips for deformable object manipulation, within human-guided APE cycles. The system accelerates fingertip discovery by evaluating candidates directly in the task environment, and identifies designs for contact-rich soft-material tasks within automated, human-defined optimization runs. This addresses a manipulation regime that remains challenging for robot-design pipelines relying on simulation or predefined fingertips. Within REACTOR, exogenous APE discovers novel fingertips that enable a robot arm to accurately press unknown spring-loaded buttons with 3 mm travel depth. The resulting designs allow for firm one-arm or bimanual pulling of unknown materials, including strings with up to 50 N and six of the seven tested fabrics with up to 52 N, without observed slipping or material damage. Adopting CRDS points to a shift in how robot design and synthesis can be performed at scale. A complementary modeling analysis suggests a design & synthesis acceleration potential of ≈ 150× for a CRDS system with 10 AI design assistants operating at 10× human design speed.</p>
+</details>
+<div class="guide">
+<h2>From Robot Design Challenges to Physical Discovery</h2>
+<p><strong>Cooperative Robot Discovery and Synthesis (A–D).</strong> Translating human manipulation capabilities into robotic embodiments (A) remains challenging due to design errors and biases, slow fabrication, unknown object properties, and the sim-to-real gap (B). Cooperative Robot Discovery and Synthesis (CRDS) addresses these challenges by integrating human creativity, AI-assisted design, automated physical synthesis, and experimental evaluation into a continuous design loop (C), enabling the discovery of robot components that meet task-specific performance requirements (D).</p>
+<p><strong>Experimental Validation (E–L).</strong> We investigate how fingertip geometry (E) enables reliable manipulation of deformable objects (F) and generalization across different materials (G). Our self-driving engineering laboratory REACTOR implements CRDS through Exogenous Artificial Physical Evolution (H), iteratively generating fingertip geometries (I), fabricating physical candidates (J), measuring their task performance (K), and validating selected designs on a robotic platform (L).</p>
+<p><strong>Discovery and Transfer (M–O).</strong> Successive physical experiments drive the evolution of fingertip geometries (M) and their underlying design parameters (N). Following a human-guided design refinement, the optimized fingertips successfully transfer to bimanual robotic manipulation across six of seven tested fabrics (O).</p>
+<p><strong>Synthesis Quality (P–R).</strong> High-resolution surface profiling (P), geometric feature extraction (Q), and statistical analysis across fabricated samples (R) indicate that the observed performance improvements are attributable to design evolution rather than systematic manufacturing inaccuracies.</p>
+</div>
+<figure><a href="static/images/Main-Figure_v2-12.svg" target="_blank"><img loading="lazy" src="static/images/Main-Figure_v2-12.svg" alt="Overview of design challenges, CRDS, the laboratory, fingertip performance and fabrication quality">Full size ↗</a></figure>
+</details>
+<details class="section" id="motivation"><summary>Motivation and state of the art<small>Why advances in robotics depend on faster hardware development</small></summary>
+<div class="stacked">
+<div><h2>The design problem</h2>
+<details class="fold"><summary>Video · Problem statement and mountain analogy</summary>
+<div data-video="1"></div>
+</details>
+<p>Advances in AI have improved robotic perception, reasoning and planning, yet a robot’s physical capabilities remain constrained by its embodiment. Hardware development is slow, labor-intensive and susceptible to design errors and human bias. While simulation accelerates design exploration, accurately predicting contact, friction and deformation remains challenging. The resulting sim-to-real gap often necessitates repeated cycles of design, fabrication and physical testing.</p>
+</div>
+<div><h2>State of the art and research gap</h2>
+<details class="fold"><summary>Video · State of the art</summary>
+<div data-video="2"></div>
+</details>
+<p>Simulation-based optimization, interactive design tools and generative AI have advanced robot hardware design automation. Evolutionary robotics has further demonstrated automated physical fabrication and evaluation through Artificial Physical Evolution (APE). Existing approaches predominantly pursue endogenous objectives, such as improving a robot’s locomotion. Integrating human expertise, computational design exploration and continuous physical feedback remains challenging, particularly when extending physical evolution to tasks that require robots to manipulate their environment.</p>
+</div>
+</div></details>
+<details class="section"><summary>Cooperative Robot Discovery and Synthesis<small>How human decisions guide automated experiments</small></summary>
+<details class="fold"><summary>Video · Design approach and hypotheses</summary>
+<div data-video="3"></div>
+</details>
+<p>Cooperative Robot Discovery and Synthesis (CRDS) integrates human expertise, AI-assisted design, automated prototyping and experimental evaluation into an iterative discovery process. The human expert and AI design assistant develop concepts and translate them into digital designs. Selected candidates are physically fabricated and evaluated using Exogenous Artificial Physical Evolution (APE), where evolutionary fitness is determined by the robot’s ability to achieve desired changes in its environment, such as grasping and pulling a deformable object. The resulting experimental feedback guides subsequent design iterations. Human experts can intervene at any stage to interpret results, revise concepts and redirect the search, combining human creativity with computational scalability and continuous physical feedback.</p>
+<figure><a href="static/images/Design-Paradigm-Blockdiagram_v1-09_APE-and-CRDS.svg" target="_blank"><img loading="lazy" src="static/images/Design-Paradigm-Blockdiagram_v1-09_APE-and-CRDS.svg" alt="Artificial Physical Evolution and CRDS, showing how human guidance connects design, physical synthesis and fitness evaluation">Full size ↗</a></figure>
+</details>
+<details class="section" id="reactor"><summary>REACTOR<small>One physical iteration, from a digital design to a measured grip</small></summary>
+<details class="fold"><summary>Video · REACTOR fingertip use case</summary>
+<div data-video="4"></div>
+</details>
+<p>REACTOR (Robot Embodiment through Automated Creation, Testing, and Optimization-based Refinement) is a self-driving engineering laboratory that realizes Exogenous Artificial Physical Evolution for robot fingertip discovery. Its operational workflow (A) and physical implementation (B) integrate evolutionary design, automated synthesis and experimental evaluation into a closed loop. Within a human-defined design space, an evolutionary algorithm generates candidate geometries and translates them into manufacturing instructions (1). A first robot coordinates the 3D printing of fingertips directly onto prefabricated fingerbases and their subsequent storage (2–4). A second robot automatically mounts the fabricated fingers onto its gripper (5) and evaluates their performance in button-pressing, string-pulling and fabric-pulling experiments (6). Measured displacement and pulling forces provide task-specific fitness feedback that guides subsequent design iterations. Between optimization runs, human experts can use experimental insights to refine design concepts, adjust optimization parameters and adapt testing procedures.</p>
+<div class="media">
+<figure><a href="static/images/Testbed-Process-Components_v1-13.svg" target="_blank"><img loading="lazy" src="static/images/Testbed-Process-Components_v1-13.svg" alt="REACTOR operations and modules showing Proto-Bot, printers, magazines, Guinea-Bot and test stations">Full size ↗</a></figure>
+</div></details>
+<details class="section" id="results">
+<summary>Experimental results</summary>
+<details class="fold"><summary>Video · Experiment results</summary>
+<div data-video="5"></div>
+</details>
+<p>We evaluated REACTOR across three manipulation tasks (E1–3) involving distinct physical interactions with deformable objects and compliant mechanisms. Evolutionary optimization identified fingertip geometries capable of accurately pressing spring-loaded buttons to a depth of 3 mm (A) and pulling strings with forces of up to 50 N (B). The initial fabric-pulling experiment (C) revealed limitations in the spike-based fingertip design, prompting a human-guided revision of the grasping mechanism and experimental procedure. The subsequent optimization run (D) produced a friction-based jamming design capable of pulling fabrics with forces of up to 52 N. Transferred to a bimanual robotic platform (F), the optimized design achieved an overall success rate of 86% across seven different fabrics without observed material damage.</p>
+<figure><a href="static/images/Results_Experiments_v2-07.svg" target="_blank"><img loading="lazy" src="static/images/Results_Experiments_v2-07.svg" alt="Fingertip optimization for button pressing, string pulling and two fabric trials, with bimanual validation">Full size ↗</a></figure>
+
+</details>
+<details class="section" id="model">
+<summary>CRDS Design and Synthesis Model</summary>
+<details class="fold"><summary>Video · Design discovery model</summary>
+<div data-video="6"></div>
+</details>
+<p>The CRDS Design and Synthesis Model investigates how cooperation between human experts and AI design assistants influences discovery speed and design quality. Multiple computational assistants explore alternative designs in parallel, returning their best candidates to the human expert, who evaluates improvements and redirects the search (A). The resulting interaction enables cooperative exploration of complex design landscapes (B). Simulation results (C) suggest that ten AI design assistants operating at ten times human design speed could accelerate design discovery by up to 150 times compared with human-only optimization. Further analysis examines how parallel experimentation, faster fabrication and reduced iteration requirements could support increasingly complex design problems.</p>
+<figure><a href="static/images/Design-Discover-Model-Math-Concept-Result_v1-08.svg" target="_blank"><img loading="lazy" src="static/images/Design-Discover-Model-Math-Concept-Result_v1-08.svg" alt="Model of human and AI design search, simulated search paths and convergence speeds">Full size ↗</a></figure>
+
+</details>
+<details class="section" id="outlook">
+<summary>Discussion and outlook</summary>
+<details class="fold"><summary>Video · Discussion and outlook</summary>
+<div data-video="7"></div>
+</details>
+<p>REACTOR demonstrates how physical experimentation can drive robot hardware discovery where contact, friction and deformation remain difficult to simulate. Beyond identifying functional designs, these experiments generate real-world interaction data that could improve physical simulations and support the development of AI-based design models. The proposed CRDS roadmap (A) envisions a progressive increase in design complexity, extending from individual component geometries toward the integrated discovery of materials, sensing, actuation and mechanical structures, ultimately enabling the co-design of entire robotic hands. This progression could establish a foundation for the cooperative discovery and synthesis of increasingly complex engineering systems, with potential applications beyond robotics (B).</p>
+<figure><a href="static/images/Future-Roadmap_v2-05.jpg" target="_blank"><img loading="lazy" src="static/images/Future-Roadmap_v2-05.jpg" alt="Proposed extensions from fingertips to robotic hands and other engineering applications">Full size ↗</a></figure>
+
+</details>
+</main><script src="static/page.js"></script></html>
