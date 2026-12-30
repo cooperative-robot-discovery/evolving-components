@@ -1,3 +1,20 @@
+const citation = document.querySelector('#citation')
+const citationToggle = document.querySelector('[aria-controls="citation"]')
+const copyStatus = citation.querySelector('[role="status"]')
+citationToggle.onclick = () => {
+  citation.hidden = !citation.hidden
+  citationToggle.setAttribute('aria-expanded', String(!citation.hidden))
+  copyStatus.textContent = ''
+}
+citation.querySelector('button').onclick = async () => {
+  try {
+    await navigator.clipboard.writeText(citation.querySelector('pre').textContent)
+    copyStatus.textContent = 'Copied'
+  } catch {
+    copyStatus.textContent = 'Select the entry above and copy it manually.'
+  }
+}
+
 const sections = [...document.querySelectorAll('.section')]
 const allButton = document.querySelector('#all')
 const expanded = () => sections.every(section => section.open)

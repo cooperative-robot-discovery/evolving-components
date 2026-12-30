@@ -9,12 +9,23 @@
 <div class="aff"><sup>1</sup> Chair of Robotics and Systems Intelligence, Technical University Munich<br>
 <sup>2</sup> Munich Institute of Robotics and Machine Intelligence, TUM<br>
 <sup>3</sup> Mohamed bin Zayed University of Artificial Intelligence, Abu Dhabi</div>
-<div class="resources" role="group" aria-label="Paper resources, coming soon">
-<button type="button" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h10l4 4v14H5z M14 3v5h5 M9 12h6 M9 16h6"/></svg>arXiv</button>
-<button type="button" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h7l2 2h9v12H3z M3 11h18"/></svg>Supplementary Material</button>
-<button type="button" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3Q6 3 6 6v3q0 3-3 3 3 0 3 3v3q0 3 3 3 M15 3q3 0 3 3v3q0 3 3 3-3 0-3 3v3q0 3-3 3"/></svg>BibTeX</button>
+<div class="resources" role="group" aria-label="Paper resources">
+<a href="https://arxiv.org/abs/2612.45486" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h10l4 4v14H5z M14 3v5h5 M9 12h6 M9 16h6"/></svg>arXiv</a>
+<a href="https://syncandshare.lrz.de/getlink/fi9TfgS3WvpWqTS2Fy3TLB/Nature_Supplementary-Material" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h7l2 2h9v12H3z M3 11h18"/></svg>Supplementary Material</a>
+<button type="button" aria-controls="citation" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3Q6 3 6 6v3q0 3-3 3 3 0 3 3v3q0 3 3 3 M15 3q3 0 3 3v3q0 3 3 3-3 0-3 3v3q0 3-3 3"/></svg>BibTeX</button>
 </div>
-<div class="availability">Resource links coming soon</div>
+<div id="citation" hidden>
+<pre>@misc{ringwald2026interactiveselfdrivinglaboratoryrobot,
+  title={An Interactive Self-driving Laboratory for Robot Component Discovery: Fingertip Design as a Case Study},
+  author={Johannes Ringwald and Sami Haddadin},
+  year={2026},
+  eprint={2612.45486},
+  archivePrefix={arXiv},
+  primaryClass={cs.RO},
+  url={https://arxiv.org/abs/2612.45486},
+}</pre>
+<button type="button">Copy BibTeX</button> <span role="status"></span>
+</div>
 </header>
 <p class="intro">How can robot components be designed for physical interactions that are difficult to predict in simulation?</p>
 <p class="intro">We introduce <strong>Cooperative Robot Discovery and Synthesis (CRDS)</strong>, an approach that combines human engineering expertise with automated physical experimentation. Its implementation in <strong>REACTOR</strong>, a self-driving engineering laboratory, is demonstrated through the discovery of robotic fingertips for manipulating deformable objects.</p>
@@ -27,7 +38,7 @@
 </a>
 </div>
 <nav><strong>Explore the study</strong><button id="all">Expand all</button></nav>
-<details class="section"><summary>How physical experiments can drive cooperative robot discovery -<small><em>The full abstract and a visual overview of cooperative robot discovery through physical experimentation.</em></small></summary>
+<details class="section"><summary>How physical experiments can drive cooperative robot discovery<small><em>The full abstract and a visual overview of cooperative robot discovery through physical experimentation.</em></small></summary>
 <details class="fold"><summary>Full abstract</summary>
 <p>Robot deployment in contact-rich real-world tasks remains constrained by a slow, error-prone, and sim-to-real gap-plagued hardware design process. To address this challenge, we introduce Cooperative Robot Discovery and Synthesis (CRDS) as an interactive expert-centered paradigm for robot and engineering embodiment discovery, combining human expertise with AI design assistance and experiment outcome-based feedback for exogenous physical evolutionary optimization. CRDS extends the self-driving laboratory paradigm from automated scientific experimentation to expert-centered engineering embodiment discovery, merging continuous human creative guidance with computational scalability, while tunneling the sim-to-real gap through task-grounded real-world synthesis and fitness feedback, leveraging the concept of Artificial Physical Evolution (APE). As an instantiation of CRDS, we introduce REACTOR, to our knowledge, the first domain-specific self-driving engineering laboratory that realizes exogenous APE as its operational principle to automate physical synthesis, testing, and evolutionary optimization of robot fingertips for deformable object manipulation, within human-guided APE cycles. The system accelerates fingertip discovery by evaluating candidates directly in the task environment, and identifies designs for contact-rich soft-material tasks within automated, human-defined optimization runs. This addresses a manipulation regime that remains challenging for robot-design pipelines relying on simulation or predefined fingertips. Within REACTOR, exogenous APE discovers novel fingertips that enable a robot arm to accurately press unknown spring-loaded buttons with 3 mm travel depth. The resulting designs allow for firm one-arm or bimanual pulling of unknown materials, including strings with up to 50 N and six of the seven tested fabrics with up to 52 N, without observed slipping or material damage. Adopting CRDS points to a shift in how robot design and synthesis can be performed at scale. A complementary modeling analysis suggests a design & synthesis acceleration potential of ≈ 150× for a CRDS system with 10 AI design assistants operating at 10× human design speed.</p>
 </details>
