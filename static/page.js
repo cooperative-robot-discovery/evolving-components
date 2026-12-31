@@ -57,7 +57,18 @@ function revealSection() {
 }
 window.addEventListener('hashchange', revealSection)
 revealSection()
-fetch('videos.json').then(response => response.json()).then(data => {
+fetch('static/videos.json').then(response => {
+  if (!response.ok) throw new Error('Video list unavailable')
+  return response.json()
+}).then(data => {
   videos = data
   update()
-}).catch(() => document.querySelectorAll('[data-video]').forEach(box => box.textContent = 'Video available in the local preview.'))
+}).catch(() => {
+  const playlist = document.querySelector('a.playlist')
+  for (const box of document.querySelectorAll('details [data-video]')) {
+    const link = document.createElement('a')
+    link.href = playlist.href
+    link.textContent = 'Watch the video series on YouTube ↗'
+    box.replaceChildren(link)
+  }
+})
